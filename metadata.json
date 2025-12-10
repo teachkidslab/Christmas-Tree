@@ -1,0 +1,5 @@
+{
+  "name": "Interactive Christmas Tree",
+  "description": "A 3D particle Christmas tree with interactive lights, garland modes, and AI-generated color themes.",
+  "requestFramePermissions": []
+}
